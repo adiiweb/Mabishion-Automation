@@ -1,0 +1,12 @@
+The existing internal brief receipt now distinguishes missing current review, mismatched market, incomplete comparison, missing paid demand, and missing verified distinct buyer outcome. It reports the exact research revision without exporting evidence notes. The practice case remains on hold for validation; this package installs no evidence provider, checkout, integration, or release authority.
+PASS 5/5 Chromium with status receipt: visible hold on exact old brief; no select/plan/build controls; old select POST blocked; dashboard retains hold.
+1..132
+# tests 132
+# suites 0
+# pass 132
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35475.122344
+8fa06fc898f9b32dbf10340def06bac6ce9d824a5b641fecdff6ff84f528f41a  Mabishion-Inhouse-Private-Shortlist-Receipt.zip
