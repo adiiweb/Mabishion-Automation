@@ -1,0 +1,8 @@
+Task 09: private scheduled research qualification (13 Dec 2026).
+7 focused tests passed in the private cloud against the pinned Support-build brief intake: source admission and cap, request binding and stop, and single-worker dispatch.
+A new saved library tool-lending topic went through the existing hosted search and back into the same brief. Two pages were opened from one institution; evidence remains context only. No verified purchases, product choice, or approval.
+The dispatcher passes only the public topic and allowed sites to the search helper. A concurrent run did not start a second search or overwrite results. A prior interrupted worker record blocks a new worker until checked. A temporary search outage left the brief unchanged and permitted a safe retry.
+The standalone application does not have a live provider or paid integration. No credentials, customer data, publishing, payment, or deployment in this test.
+
+Cold exact package: 116 passed, 0 failed. Browser and live payout not tested.
+e2275a0cd6fdbd1733b2d7761f1945e23d3337b2409cc59ec238f012ab13dac9  Mabishion-Inhouse-Private-Public-Research.zip
