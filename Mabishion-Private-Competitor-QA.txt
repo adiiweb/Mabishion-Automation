@@ -1,0 +1,13 @@
+Private competitor qualification, 13 December 2026.
+An opened-sources-only comparison kept five distinct listings and one separate free alternative. Four listed observations had verified currencies; the fifth stayed unknown. No currency conversion, customer records, dated sales claims or buyer geography inferred.
+Seven focused cases cover deduplication by listing, label and title scope, missing or wrong source, original currencies, missing price and alternatives, five-listing floor, and no product selection. Dropping a single opened offer held the public fixture. Status is comparison-only, not demand, owner approval or launch.
+1..123
+# tests 123
+# suites 0
+# pass 123
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35765.990465
+b17d2ca8ecb7115a580289554f6450e5bbd60992eda64390cec94ae952adedd8  Mabishion-Inhouse-Private-Competitor-Review.zip
