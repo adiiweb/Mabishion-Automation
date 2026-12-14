@@ -1,0 +1,6 @@
+Private exact-version approval QA, 14 Dec 2026.
+Exact unchanged baseline: commit 90534bc6bae4190ab492e99afe4c9cfdb8b28f31; archive SHA-256 8fa06fc898f9b32dbf10340def06bac6ce9d824a5b641fecdff6ff84f528f41a.
+15:57 UTC: 1 focused engine test passed. 16:07 UTC: 5 approval-focused Chromium checks passed, plus 2 setup checks. These are not additions to a rerun of the baseline suite.
+With a synthetic no-internship resume case, explicit selection and a current exact-version simulated consent admitted a supported test-only labeled PDF specification. Older version, absent confirmation and wrong binding do not authorize the plan. Repeating the consent reused the receipt, reopen preserved it, editing invalidated it, strict mode hid the synthetic decision. The separate Builder step was not invoked and there were no output artifacts or releases.
+The existing private PDF spec rejects non-ASCII titles. Rehearsal used an ASCII title; no application logic was modified. No marketplace credentials, buyers, product ZIP, or live approval was used.
+To reproduce: use two fresh copies of the baseline, copy the respective test scripts in, run node --test exact-fixture-approval.test.mjs and python approval-browser-check.py with Playwright and the known loopback Chromium test runtime (/tmp/chromium).
