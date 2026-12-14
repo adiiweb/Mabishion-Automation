@@ -1,0 +1,5 @@
+Private exact-artifact manual QA, 14 Dec 2026 16:57 UTC.
+Baseline archive SHA 8fa06fc898f9b32dbf10340def06bac6ce9d824a5b641fecdff6ff84f528f41a (commit 90534bc6bae4190ab492e99afe4c9cfdb8b28f31).
+Four focused Chromium checks passed. Earlier stages in the trace are fixture setup, not manual QA checks.
+Synthetic PDF SHA c2079d06c7d8f61e8701a82b19c080a2a4695e6cc4d8c47380f19bb67715f230. Automatic validation did not count as manual QA. An observed PASS for the exact fictional PDF persisted after reload. A deliberately simulated FAIL was recorded separately as a negative control, not an actual content defect. Wrong artifact hashes, stale record versions and stale plan submissions were rejected. No release was enabled. No production source, account or real fixture changes.
+Reproduce with baseline archive extracted, Python Playwright and loopback Chromium installed at /tmp/chromium. Copy manual-qa-browser-check.py into the extracted baseline and run it. The script only uses temporary private state and synthetic inputs, and writes its test artifact to the extraction folder.
