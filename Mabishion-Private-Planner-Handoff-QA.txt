@@ -1,0 +1,10 @@
+14 Dec 2026 15:27 UTC scheduled private rehearsal
+Baseline archive SHA-256: 8fa06fc898f9b32dbf10340def06bac6ce9d824a5b641fecdff6ff84f528f41a
+Baseline private repo commit: 90534bc6bae4190ab492e99afe4c9cfdb8b28f31
+Two focused tests passed from fresh extraction, no source files changed. Initial harness tried a scoped adapter without verified capture authority; expected safety rejection. Reproduced with the existing confirmed-local synthetic import. No network, genuine marketplace data, real approval, or external action.
+Strict path rejected both missing review and explicitly synthetic paid signals (no selection or Planner).
+Existing explicitly private fixture path accepted explicit test selection, preserved exact saved brief and unknown demand, rejected stale and cross-packet inputs, and reopened the same plan. Its draft waits for owner review; no plan approval or Builder. Strict read of same private fixture database refused the packet/plan. Changed synthetic evidence invalidated the old plan.
+This is an engine-only private rehearsal, not proof of strict positive production path, browser approval, or market demand. Do not combine the two new tests with the archived 132 tests as a newly rerun suite.
+14 Dec, 15:37 UTC browser run on another fresh extraction: 5/5 Chromium checks.
+The browser required explicit fixture selection, showed exact brief/limits, saved and reopened the Planner draft, kept Builder and live release closed, and did not expose the fixture plan in strict mode. No approval was granted. No app source changed. No customer data, actual product archive, or database is included.
+Reproduction: verify the baseline archive SHA above and extract a fresh offline copy. Copy test source files into it. Run node --test resume-private-handoff.test.mjs, then run python browser-check.py using Playwright and local Chromium at /tmp/chromium. Loopback only; no external requests.
