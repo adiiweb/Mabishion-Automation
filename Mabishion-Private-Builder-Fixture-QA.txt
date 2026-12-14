@@ -1,0 +1,5 @@
+Private synthetic Builder rehearsal, 14 Dec 2026.
+Unchanged baseline: commit 90534bc6bae4190ab492e99afe4c9cfdb8b28f31 / archive SHA 8fa06fc898f9b32dbf10340def06bac6ce9d824a5b641fecdff6ff84f528f41a.
+One focused engine test passed at 16:27 UTC. Four Builder-specific Chromium checks passed at 16:37 UTC; earlier prerequisites in the browser trace are setup, not additional Builder checks.
+The separate consented private Builder action made the same one-page labeled PDF in the engine and browser. SHA-256 c2079d06c7d8f61e8701a82b19c080a2a4695e6cc4d8c47380f19bb67715f230. It survived reload unchanged, disappeared when the plan changed, and was not visible in strict mode. Both fictional fields and the PRIVATE TEST ONLY notice were readable on the rendered page without clipping. No live actions, no actual product archive or user data, no app source changes. The separately persisted QA lifecycle is not covered here.
+To reproduce: verify and freshly extract the baseline archive. Copy each test in. Run node --test resume-builder.test.mjs and then python builder-browser-check.py with Playwright and the existing /tmp/chromium runtime (loopback only).
